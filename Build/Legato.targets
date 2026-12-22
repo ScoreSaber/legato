@@ -147,7 +147,7 @@
       <LegatoEnableGameSettings Condition="'$(LegatoEnableGameSettings)' == '' AND '@(_LegatoGameSettingsReference)' != ''">true</LegatoEnableGameSettings>
       <LegatoEnablePlatform Condition="'$(LegatoEnablePlatform)' == '' AND '$(LegatoTargetProfile)' == '1.29.0' AND '@(_LegatoMainReference)' != '' AND '@(_LegatoOculusPlatformReference)' != ''">true</LegatoEnablePlatform>
       <LegatoEnablePlatform Condition="'$(LegatoEnablePlatform)' == '' AND ('$(LegatoTargetProfile)' == '1.37.1' OR '$(LegatoTargetProfile)' == '1.38.0' OR '$(LegatoTargetProfile)' == '1.40.0') AND '@(_LegatoPlatformUserModelReference)' != ''">true</LegatoEnablePlatform>
-      <LegatoEnablePlatform Condition="'$(LegatoEnablePlatform)' == '' AND '$(LegatoTargetProfile)' == '1.42.0' AND '@(_LegatoPlatformCoreReference)' != '' AND '@(_LegatoSteamReference)' != ''">true</LegatoEnablePlatform>
+      <LegatoEnablePlatform Condition="'$(LegatoEnablePlatform)' == '' AND ('$(LegatoTargetProfile)' == '1.42.0' OR '$(LegatoTargetProfile)' == '1.46.0') AND '@(_LegatoPlatformCoreReference)' != '' AND '@(_LegatoSteamReference)' != ''">true</LegatoEnablePlatform>
       <LegatoEnableHarmonyEvents Condition="'$(LegatoEnableHarmonyEvents)' == '' AND '@(_LegatoHarmonyReference)' != ''">true</LegatoEnableHarmonyEvents>
       <LegatoEnableHttp Condition="'$(LegatoEnableHttp)' == '' AND '@(_LegatoHttpReference)' != ''">true</LegatoEnableHttp>
       <LegatoEnableSpatialTracking Condition="'$(LegatoEnableSpatialTracking)' == '' AND '@(_LegatoSpatialTrackingReference)' != ''">true</LegatoEnableSpatialTracking>
@@ -162,7 +162,7 @@
       <Compile Include="$(LegatoSourceRoot)ForwardPolyfills\**\Transitions\1.38.0-1.40.0\**\*.cs"
                Condition="'@(_LegatoDataModelsReference)' != '' AND '$(LegatoSourceOrder)' != '' AND '$(LegatoTargetOrder)' != '' AND $(LegatoSourceOrder) &lt;= 2 AND $(LegatoTargetOrder) &gt;= 3" />
       <Compile Include="$(LegatoSourceRoot)ForwardPolyfills\**\Transitions\1.40.0-1.42.0\**\*.cs"
-               Condition="('@(_LegatoAudioReference)' != '' OR ('$(LegatoTargetProfile)' == '1.42.0' AND '@(_LegatoMainReference)' != '')) AND '$(LegatoSourceOrder)' != '' AND '$(LegatoTargetOrder)' != '' AND $(LegatoSourceOrder) &lt;= 3 AND $(LegatoTargetOrder) &gt;= 4" />
+               Condition="('@(_LegatoAudioReference)' != '' OR (('$(LegatoTargetProfile)' == '1.42.0' OR '$(LegatoTargetProfile)' == '1.46.0') AND '@(_LegatoMainReference)' != '')) AND '$(LegatoSourceOrder)' != '' AND '$(LegatoTargetOrder)' != '' AND $(LegatoSourceOrder) &lt;= 3 AND $(LegatoTargetOrder) &gt;= 4" />
       <Compile Include="$(LegatoSourceRoot)Polyfills\GlobalNamespace\BeatmapKey\BeatmapKeyExtensions.cs"
                Condition="('@(_LegatoDataModelsReference)' != '' OR ('$(LegatoTargetProfile)' == '1.29.0' AND '@(_LegatoMainReference)' != '')) AND '@(_LegatoColorsReference)' != ''" />
       <Compile Include="$(LegatoSourceRoot)Library\Gameplay\**\*.cs"

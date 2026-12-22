@@ -27,6 +27,7 @@ This lists the small reusable APIs supplied by Legato. Transparent polyfills mir
 | Platform | `IPlatformFriendsProvider.GetFriendUserIds()` | Get platform friend IDs |
 | Platform | `GamePlatformAdapter` | Adapt the active game platform service |
 | Presentation | `BsmlParser.Instance` | Get the BSML parser singleton |
+| Presentation | `ButtonClickSound.Play()` | Play the game's button click sound |
 | Presentation | `CurvedTextFactory.Create(parent, text, position)` | Create curved BSML text |
 | Presentation | `SpriteFactory.Create(image)` | Create a sprite from image bytes |
 | Presentation | `SpriteFactory.Destroy(sprite)` | Destroy a sprite and its texture |

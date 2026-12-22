@@ -27,7 +27,7 @@ namespace Legato.Beatmaps {
             return beatmapLevelsModel
                 .GetAllPacks()
                 .SelectMany(AllBeatmapLevels)
-                .Where(level => level.beatmapBasicData.Count > 0);
+                .Where(level => level.GetBeatmapKeys().Any());
 #endif
         }
 

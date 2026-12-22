@@ -26,7 +26,7 @@ namespace Legato {
 #elif BEAT_SABER_1_37_1 || BEAT_SABER_1_38_0 || BEAT_SABER_1_40_0 || BEAT_SABER_1_42_0
             beatmapLevel.GetEnvironmentName(beatmapKey.beatmapCharacteristic, beatmapKey.difficulty);
 #else
-            beatmapLevel.GetEnvironmentName(beatmapKey.characteristic, beatmapKey.difficulty);
+            beatmapLevel.GetEnvironmentName(beatmapKey.gameplayType, beatmapKey.characteristic, beatmapKey.difficulty);
 #endif
 
 #if !BEAT_SABER_1_29_0
@@ -34,7 +34,7 @@ namespace Legato {
 #if BEAT_SABER_1_37_1 || BEAT_SABER_1_38_0 || BEAT_SABER_1_40_0 || BEAT_SABER_1_42_0
             return beatmapLevel.GetDifficultyBeatmapData(beatmapKey.beatmapCharacteristic, beatmapKey.difficulty);
 #else
-            return beatmapLevel.GetDifficultyBeatmapData(beatmapKey.characteristic, beatmapKey.difficulty);
+            return beatmapLevel.GetDifficultyBeatmapData(beatmapKey.gameplayType, beatmapKey.characteristic, beatmapKey.difficulty);
 #endif
         }
 #endif
@@ -45,7 +45,7 @@ namespace Legato {
 #elif BEAT_SABER_1_37_1 || BEAT_SABER_1_38_0 || BEAT_SABER_1_40_0 || BEAT_SABER_1_42_0
             return beatmapLevel.GetColorScheme(beatmapKey.beatmapCharacteristic, beatmapKey.difficulty);
 #else
-            return beatmapLevel.GetColorScheme(beatmapKey.characteristic, beatmapKey.difficulty);
+            return beatmapLevel.GetDifficultyBeatmapData(beatmapKey.gameplayType, beatmapKey.characteristic, beatmapKey.difficulty)?.beatmapColorScheme;
 #endif
         }
     }

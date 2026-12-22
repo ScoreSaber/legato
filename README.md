@@ -13,7 +13,7 @@ dotnet tool install --global LegatoBS.Tool
 
 legato install src/MyMod.csproj \
   --source-version 1.29.0 \
-  --target-version 1.44.1
+  --target-version 1.47.0
 ```
 
 Something like [ScoreSaber](https://github.com/ScoreSaber/pc-mod) uses the latest game as its source version then changes the target version for each build
@@ -27,11 +27,11 @@ The same setup can be added by hand:
 ```xml
 <PropertyGroup>
   <LegatoSourceVersion>1.29.0</LegatoSourceVersion>
-  <LegatoTargetVersion>1.44.1</LegatoTargetVersion>
+  <LegatoTargetVersion>1.47.0</LegatoTargetVersion>
 </PropertyGroup>
 
 <ItemGroup>
-  <PackageReference Include="LegatoBS" Version="0.1.1" PrivateAssets="all" />
+  <PackageReference Include="LegatoBS" Version="0.1.2" PrivateAssets="all" />
 </ItemGroup>
 ```
 
@@ -44,6 +44,7 @@ The same setup can be added by hand:
 | `1.38.0` | `1.38.0-1.39.1` |
 | `1.40.0` | `1.40.0-1.40.8` |
 | `1.42.0` | `1.42.0-1.44.1` |
+| `1.46.0` | `1.46.0-1.47.0` |
 
 ## How it works
 
@@ -53,9 +54,9 @@ The project needs C# 10 or later. The [library reference](LIBRARY.md) lists the 
 
 ## Porting an old mod
 
-For a mod such as SongBrowser for example which was written for 1.29.0 and hypothetically being updated to 1.44.1:
+For a mod such as SongBrowser for example which was written for 1.29.0 and hypothetically being updated to 1.47.0:
 
-1. Run `legato install` with `1.29.0` as the source and `1.44.1` as the target
+1. Run `legato install` with `1.29.0` as the source and `1.47.0` as the target
 2. Update the game references, mod dependencies and manifest
 3. Build the existing source and fix anything Legato doesn't cover
 4. Test the build against the target
